@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "You must cite this work when you use it, quote it or build on it. Please use the citation below."
+title: "Neuronal Sea: Exact Mathematical Memory and the Limits of Further Compression"
+type: dataset
+authors:
+  - family-names: Anady
+    given-names: Joseph
+    orcid: "https://orcid.org/0009-0008-8625-949X"
+    affiliation: "ThatAIguy Research"
+version: "0.7"
+date-released: "2026-11-27"
+doi: "10.5281/zenodo.24616833"
+license: CC-BY-NC-ND-4.0
+url: "https://thataiguy.org/research/neuronal-sea/"
+repository: "https://huggingface.co/datasets/Janady07/neuronal-sea"
+repository-code: "https://github.com/Janady13/neuronal-sea-research"
+abstract: "Neuronal Sea 0.7 stores mathematical records as shared, typed structures. The complete active checkpoint occupies 12,494,630 bytes for 73,419,411 canonical bytes, including its graph and indexes. All 32,228 records matched their reference hashes. The paper compares conventional codecs and examines the limits of further compression on this corpus."
+keywords:
+  - mathematical knowledge representation
+  - structural sharing
+  - lossless compression
+  - exact arithmetic
+  - selective interpretation
+  - reproducible systems research
+preferred-citation:
+  type: report
+  title: "Neuronal Sea: Exact Mathematical Memory and the Limits of Further Compression"
+  authors:
+    - family-names: Anady
+      given-names: Joseph
+      orcid: "https://orcid.org/0009-0008-8625-949X"
+      affiliation: "ThatAIguy Research"
+  institution:
+    name: "ThatAIguy Research"
+  year: 2026
+  month: 11
+  version: "0.7"
+  doi: "10.5281/zenodo.24616833"
+  url: "https://thataiguy.org/research/neuronal-sea/"
+  license: CC-BY-NC-ND-4.0
+  copyright: "Copyright (c) 2026 Joseph Anady"
